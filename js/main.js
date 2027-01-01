@@ -22,4 +22,30 @@
   var anyContact = isSet(S.phoneDial) || isSet(S.enquiryEmail);
   document.querySelectorAll("[data-contact-soon]").forEach(function (el) { el.hidden = anyContact; });
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+  // Stills carousel: swipe or scroll sideways; the arrows move it one image at a time.
+  var track = document.querySelector("[data-stills-track]");
+  if (track) {
+    var buttons = document.querySelectorAll("[data-stills]");
+    var step = function () { var li = track.querySelector("li"); return li ? li.getBoundingClientRect().width + 16 : track.clientWidth; };
+    var sync = function () {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      buttons.forEach(function (b) { b.disabled = b.getAttribute("data-stills") === "-1" ? track.scrollLeft <= 2 : track.scrollLeft >= max; });
+    };
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        track.scrollBy({ left: Number(b.getAttribute("data-stills")) * step(), behavior: smooth ? "smooth" : "auto" });
+      });
+    });
+    track.addEventListener("scroll", sync, { passive: true });
+    window.addEventListener("resize", sync);
+    sync();
+  }
+
+  // Only one film plays at a time.
+  var films = document.querySelectorAll(".film video");
+  films.forEach(function (v) {
+    v.addEventListener("play", function () { films.forEach(function (o) { if (o !== v) o.pause(); }); });
+  });
 })();

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FrameLease | Property photography and video tours in Manchester</title>
-<meta name="description" content="Photography and property video tours for high-end houses and apartments in Manchester. Simple fixed prices. A sister company to FreshLease.">
+<meta name="description" content="Photography and property video tours for high-end houses and apartments in Manchester. Simple pricing. A sister company to FreshLease.">
 <meta name="theme-color" content="#0A0A0A">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
@@ -23,6 +23,7 @@
     <a class="wordmark" href="#top" aria-label="FrameLease, home">Frame<span>Lease</span></a>
     <nav aria-label="Main">
       <ul class="nav">
+        <li><a href="#work">Work</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -39,15 +40,53 @@
     <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <p class="eyebrow">Property photography &amp; film &middot; Manchester</p>
     <h1 id="hero-h">Photography and film for <em>exceptional</em> homes</h1>
-    <p class="lead">Photos and video tours for high-end houses and apartments, made to sell and let them faster. Simple fixed prices.</p>
+    <p class="lead">Photos and video tours for high-end houses and apartments, made to sell and let them faster. Simple pricing.</p>
     <div class="hero-actions">
       <a class="btn btn-solid" href="#pricing">See pricing</a>
       <a class="btn btn-ghost" href="#contact">Book a shoot</a>
     </div>
+    <p class="credits">Credits include the BBC, Universal and Paramount.</p>
   </div>
 </section>
 
-<!-- TODO: the owner's showreel and example video tours go here once he sends the files. Only his own work. -->
+<section class="section work" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <p class="eyebrow">Recent work</p>
+    <h2 id="work-h">Property films</h2>
+    <div class="films">
+      <figure class="film">
+        <video controls playsinline preload="none" poster="video/springfield-drive-poster.webp" width="1920" height="1080">
+          <source src="video/springfield-drive.mp4" type="video/mp4">
+        </video>
+        <figcaption>Springfield Drive, London</figcaption>
+      </figure>
+      <figure class="film">
+        <video controls playsinline preload="none" poster="video/one-lampton-poster.webp" width="1920" height="1080">
+          <source src="video/one-lampton.mp4" type="video/mp4">
+        </video>
+        <figcaption>One Lampton, Hounslow</figcaption>
+      </figure>
+    </div>
+
+    <div class="stills" aria-labelledby="stills-h">
+      <div class="stills-head">
+        <h3 id="stills-h">Frames from recent films</h3>
+        <div class="stills-nav">
+          <button type="button" class="arrow" data-stills="-1" aria-label="Previous images">&larr;</button>
+          <button type="button" class="arrow" data-stills="1" aria-label="Next images">&rarr;</button>
+        </div>
+      </div>
+      <ul class="stills-track" data-stills-track tabindex="0" aria-label="Frames from recent films, scroll sideways">
+        <li><img src="img/work/living-room.webp" width="1600" height="900" loading="lazy" alt="Open-plan living room with a grey sofa, marble coffee table and garden doors"></li>
+        <li><img src="img/work/kitchen.webp" width="1600" height="900" loading="lazy" alt="Bright kitchen with pale units and doors out to a garden"></li>
+        <li><img src="img/work/bedroom.webp" width="1600" height="900" loading="lazy" alt="Bedroom with an upholstered bed, seen through the doorway"></li>
+        <li><img src="img/work/bathroom.webp" width="1600" height="900" loading="lazy" alt="White bathroom with a glass shower screen and heated towel rail"></li>
+        <li><img src="img/work/living-room-view.webp" width="1600" height="900" loading="lazy" alt="High-floor living room with wide windows over the city"></li>
+        <li><img src="img/work/bedroom-2.webp" width="1600" height="900" loading="lazy" alt="Bedroom with mirrored wardrobes and a small dining table"></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <section class="section" id="services" aria-labelledby="services-h">
   <div class="wrap">
@@ -76,15 +115,16 @@
 <section class="section section-alt" id="pricing" aria-labelledby="pricing-h">
   <div class="wrap">
     <p class="eyebrow">Pricing</p>
-    <h2 id="pricing-h">Simple, fixed prices</h2>
-    <p class="section-lead">One price per property. No hidden extras.</p>
-    <!-- TODO: prices are suggestions for the owner to confirm before they go live. -->
+    <h2 id="pricing-h">Simple pricing</h2>
+    <p class="section-lead">One shoot, one price per property. Filming takes a single morning, and photos can be taken on the same visit.</p>
+    <!-- Prices set from market research on 1 January 2027, for the owner to confirm. -->
     <div class="tiers">
       <article class="tier">
         <h3>Photography</h3>
-        <p class="price">&pound;295</p>
+        <p class="price"><span class="from">From</span> &pound;395</p>
         <ul>
           <li>Interior and exterior photos</li>
+          <li>Shot in one morning</li>
           <li>Edited, high-resolution files</li>
         </ul>
         <a class="btn btn-ghost" href="#contact">Book photography</a>
@@ -92,19 +132,20 @@
       <article class="tier tier-featured">
         <p class="tag">Best value</p>
         <h3>Photos + video tour</h3>
-        <p class="price">&pound;695</p>
+        <p class="price"><span class="from">From</span> &pound;1,095</p>
         <ul>
-          <li>Everything in Photography</li>
-          <li>Everything in Video tour</li>
-          <li>One visit, save &pound;95</li>
+          <li>A 1 to 3 minute cinematic film</li>
+          <li>Photos from the same morning</li>
+          <li>One visit, save &pound;195</li>
         </ul>
         <a class="btn btn-solid" href="#contact">Book both</a>
       </article>
       <article class="tier">
         <h3>Property video tour</h3>
-        <p class="price">&pound;495</p>
+        <p class="price"><span class="from">From</span> &pound;895</p>
         <ul>
-          <li>Cinematic walkthrough</li>
+          <li>A 1 to 3 minute cinematic film</li>
+          <li>Filmed in one morning</li>
           <li>Edited for listings and social</li>
         </ul>
         <a class="btn btn-ghost" href="#contact">Book a video tour</a>
@@ -130,6 +171,15 @@
 </main>
 
 <footer class="site-footer">
+  <div class="wrap clients" aria-labelledby="clients-h">
+    <p class="eyebrow" id="clients-h">Worked with</p>
+    <ul class="logos">
+      <li><img src="img/clients/bbc.png" width="285" height="85" alt="BBC"></li>
+      <li><img src="img/clients/universal.png" width="152" height="85" alt="Universal"></li>
+      <li><img src="img/clients/paramount.png" width="101" height="85" alt="Paramount"></li>
+      <li><img src="img/clients/liv-golf.png" width="485" height="85" alt="LIV Golf"></li>
+    </ul>
+  </div>
   <div class="wrap footer-inner">
     <a class="wordmark" href="#top" aria-label="FrameLease, back to top">Frame<span>Lease</span></a>
     <p>Property photography and video tours in Manchester. A sister company to <a href="https://fresh-lease.co.uk">FreshLease</a>.</p>

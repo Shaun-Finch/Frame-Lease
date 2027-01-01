@@ -2,17 +2,18 @@
 
 This is the website for FrameLease: photography and property video tours for high-end houses and apartments in Manchester. It's a sister company to FreshLease (fresh-lease.co.uk, a separate repository that keeps running on its own).
 
-It's a static site on GitHub Pages: plain HTML, CSS and a little vanilla JavaScript, with no framework and no build step. For now it's one page (`index.html`) plus `404.html`.
+It's a static site on GitHub Pages: plain HTML, CSS and a little vanilla JavaScript, with no framework and no build step. For now it's one page (`index.html`) plus `404.html`. `404.html` is self-contained and links home to `/Frame-Lease/`; change that link if the site moves to its own domain.
 
 ## Hard rules
 
 - **Never invent anything.** No reviews, testimonials, client names or logos, stats, awards, guarantees, turnaround times, availability promises or business details.
   - Use a real figure only when the owner supplies it.
   - Don't show placeholders on the live site. Hide an element until its setting is filled in (see Settings), or leave an HTML `<!-- TODO: … -->` comment, and tell the owner.
-- **Prices:** the prices on the page are the owner's to confirm. Don't change them without being asked. The first prices (Photography £295, Video tour £495, Photos + video £695) were suggestions; the owner must confirm them.
-- **Images and video:** only the owner's own work. Never use stock photos or someone else's work to show what FrameLease does. If a video is AI-generated, say so.
+- **Prices:** the prices on the page are the owner's to confirm. Don't change them without being asked. Current prices (set from market research on 1 January 2027, for the owner to confirm): Photography from £395, Property video tour from £895, Photos + video tour from £1,095. A shoot takes a long morning, photos can be taken on the same visit, and a 1 to 3 minute film takes a day or two to edit.
+- **Images and video:** only the owner's own work. Never use stock photos, CGI renders or someone else's work to show what FrameLease does. If anything is AI-generated, say so. The films in `video/` (Springfield Drive, London and One Lampton, Hounslow) are the owner's own, made under the owner's earlier name, Virtual Spaces, and the carousel in `img/work/` holds frames taken from them.
+- **Clients:** "Worked with" shows only the clients the owner has named: the BBC, Universal, Paramount and LIV Golf (added 1 January 2027, logos supplied by the owner, in `img/clients/`). Add or remove one only when the owner asks.
 - **No home address.** Say "Manchester".
-- **Phone:** a business number only, never the owner's personal mobile.
+- **Phone:** a business number only, never the owner's personal mobile. FrameLease uses the same number as FreshLease, 07388 281210, at the owner's request.
 - **No API keys or secrets in the code.**
 - **Never push to `main`.** Work on a branch and open a pull request. The owner reviews and merges.
 

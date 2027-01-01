@@ -18,9 +18,19 @@ Fill these in in `js/config.js`. Anything left empty stays hidden on the page.
 
 1. In the repository on GitHub, go to **Settings > Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-3. The site appears at `https://shaun-finch.github.io/Frame-Lease/` within a few minutes.
+3. The site is at **https://frame-lease.co.uk**. The domain is set in `CNAME`.
 
-For your own domain, add a `CNAME` file with the domain, point its DNS at GitHub Pages, and set it in **Settings > Pages**.
+DNS for frame-lease.co.uk (at the domain registrar):
+
+| Type | Name | Value |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | shaun-finch.github.io |
+
+Then tick **Enforce HTTPS** in **Settings > Pages** once GitHub has issued the certificate.
 
 ## Credits
 

@@ -2,7 +2,7 @@
 
 This is the website for FrameLease: photography and property video tours for high-end houses and apartments in Manchester. It's a sister company to FreshLease (fresh-lease.co.uk, a separate repository that keeps running on its own).
 
-It's a static site on GitHub Pages: plain HTML, CSS and a little vanilla JavaScript, with no framework and no build step. For now it's one page (`index.html`) plus `404.html`. `404.html` is self-contained and links home to `/Frame-Lease/`; change that link if the site moves to its own domain.
+It's a static site on GitHub Pages: plain HTML, CSS and a little vanilla JavaScript, with no framework and no build step. For now it's one page (`index.html`) plus `404.html`. The site lives at https://frame-lease.co.uk (set in `CNAME`). `404.html` is self-contained and links home to `/`.
 
 ## Hard rules
 
